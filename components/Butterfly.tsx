@@ -38,40 +38,41 @@ type NoteData = {
   id: string;
   title: string;
   text: string;
-  accent: string; // hex, drives wing color + fold mark
+  accent: string;
+  _id?: string;
 };
 
 const DEFAULT_NOTES: NoteData[] = [
   {
-    id: "n1",
-    title: "01",
-    text: "Every butterfly escapes... except me. I've been happily in love with you, Sweety, since day one. 🤍",
-    accent: "#D98E7E",
+    "id": "n1",
+    "title": "01",
+    "text": "Every butterfly escapes... except me.\"Kabhi-kabhi zindagi mein kuch log bahut kam waqt ke liye milte hain, par apni jagah hamesha ke liye bana jaate hain.\" 🤍",
+    "accent": "#D98E7E"
   },
   {
-    id: "n2",
-    title: "02",
-    text: "Is butterfly ki tarah meri har khushi ka raasta bhi aakhir tum tak hi aakar rukta hai, Sweety. 🫶",
-    accent: "#C9A15E",
+    "id": "n2",
+    "title": "02",
+    "text": "Is butterfly ki tarah ​\"Aap na bhale hi dur jao lekin na hamesha golu molu se hi rehna.\"\n​\"I love every single moment when I'm with you mann, khushiya hi khushiya hoti hai.\"",
+    "accent": "#C9A15E"
   },
   {
-    id: "n3",
-    title: "03",
-    text: "Tumne butterfly ko touch kiya... aur meri heartbeat phir se skip kar gayi, my beautiful girl. 😭❤️",
-    accent: "#7E9C68",
+    "id": "n3",
+    "title": "03",
+    "text": "No matter how life changes or how far apart we may be, I hope our friendship always stays the same.🤓🫶",
+    "accent": "#7E9C68"
   },
   {
-    id: "n4",
-    title: "04",
-    text: "Looks like you're really good at catching butterflies... no wonder you caught my heart so effortlessly. ❤️",
-    accent: "#B27A94",
+    "id": "n4",
+    "title": "04",
+    "text": "Looks like you're really good at catching butterflies... no wonder you caught my heart so effortlessly. ❤️\nStay my unpaid therapist, personal entertainer and permanent headache forever.",
+    "accent": "#B27A94"
   },
   {
-    id: "n5",
-    title: "05",
-    text: "Happy Birthday to my favorite girl in the world! You own my whole heart forever, Sweety. 🦋✨",
-    accent: "#7C8FA6",
-  },
+    "id": "n5",
+    "title": "05",
+    "text": "Happy Birthday to my favorite girl in the world! You own my whole heart forever, 🦋✨\n\"Keep your inner child alive till old.\"",
+    "accent": "#7C8FA6"
+  }
 ];
 
 /* ------------------------------- utilities -------------------------------- */
